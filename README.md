@@ -9,7 +9,7 @@ them to fit.
 | Folder | The piece | What's inside |
 |---|---|---|
 | `06-the-whole-picture/` | The 7 files that keep an AI agent building the product you meant | A map of a build's parts, and starter versions of the brief, the decision log, the instructions file, the spec, the plan, the handoff, and a living document of how the product works |
-| `claude-2026-film/` | A one-off for the end of 2026, outside the series | A prompt that turns your year of chats with Claude into a short film with its own music, ending on a poster you can post |
+| `claude-2026-film/` | A one-off for the end of 2026, outside the series | A prompt that turns your year of chats with Claude into a 60 sec video with its own music, ending on a poster you can post |
 
 ## Licence
 
