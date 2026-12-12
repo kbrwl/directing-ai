@@ -1,13 +1,13 @@
-# Your 2026 with Claude, as a short film
+# Your 2026 with Claude, as a 60 sec video
 
-A prompt that turns your year of chats with Claude into a short film you tap through, with its own music. It ends on a poster you can save and post.
+A prompt that turns your year of chats with Claude into a 60 sec video you tap through, with its own music. It ends on a poster you can save and post.
 
 ## How to make yours
 
-1. Open `prompt.md` and copy all of it. On GitHub, the copy button at the top right of the file copies the whole thing in one go.
+1. Copy the prompt with one tap at https://claude-2026-wrapped.kunal-bariwal.workers.dev, or open `prompt.md` here and use the copy button at the top right of the file.
 2. Start a new chat in Claude, outside any Project. It works best with memory and past-chat search turned on in Claude's settings.
-3. Paste the prompt and send it. Claude looks back at your year, fills in the film and shows it to you. Give it a minute or two, since it writes the whole page.
-4. Open the film with sound on. Tap the right side to go on, the left side to go back, and hold to pause. The last slide is your poster, and "Save image" opens it so you can save it or take a screenshot.
+3. Paste the prompt and send it. Claude looks back at your year, fills in the video and shows it to you. Give it a minute or two, since it writes the whole page.
+4. Open the video with sound on. Tap the right side to go on, the left side to go back, and hold to pause. The last slide is your poster, and "Save image" opens it so you can save it or take a screenshot.
 
 If a slide isn't right, tell Claude which one and what to change.
 
